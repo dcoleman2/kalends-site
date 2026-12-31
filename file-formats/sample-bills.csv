@@ -1,0 +1,5 @@
+Bill,Payee,Amount,Amount type,Repeats,Next due,Autopay,Remind days before,Tag,Notes
+Rent,Northgate Apartments,1450.00,Fixed,Monthly,2027-02-01,FALSE,5,Housing,
+Phone,Signal Mobile,85.00,Fixed,Monthly,2027-01-15,TRUE,,Phone,
+Electric,Piedmont Power,,Varies,Monthly,2027-01-20,FALSE,,Utilities,Read the meter first
+Car insurance,Harbor Mutual,612.00,Fixed,Every 6 months,2027-03-10,FALSE,14,Insurance,

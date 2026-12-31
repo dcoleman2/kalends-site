@@ -1,0 +1,80 @@
+---
+layout: default
+description: Help for Kalends, a simple bill tracker for iPhone and Mac.
+---
+<p class="muted">A simple bill tracker for iPhone and Mac: what's due, what's late, and what you've paid.</p>
+<p class="name-note">The <strong>kalends</strong> was the first day of the Roman month, when
+debts fell due. <a href="{{ '/about/' | relative_url }}">Why the name?</a></p>
+
+{% if site.app_store_id != "" %}
+<a class="store-badge" href="https://apps.apple.com/app/id{{ site.app_store_id }}">
+  <picture>
+    <source srcset="{{ '/app-store-badge-white.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
+    <img src="{{ '/app-store-badge-black.svg' | relative_url }}" alt="Download on the App Store" height="40">
+  </picture>
+</a>
+<a class="store-badge" href="https://apps.apple.com/app/id{{ site.app_store_id }}">
+  <picture>
+    <source srcset="{{ '/mac-app-store-badge-white.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
+    <img src="{{ '/mac-app-store-badge-black.svg' | relative_url }}" alt="Download on the Mac App Store" height="40">
+  </picture>
+</a>
+{% endif %}
+
+<div class="card">
+<strong>Need help?</strong> Email <a href="mailto:kalends@slateworklabs.com">kalends@slateworklabs.com</a>.
+Include the version shown in Settings → About (for example <em>1.0.0 (45)</em>), and
+whether you're using iPhone, Mac or both.
+</div>
+
+<h2>Getting started</h2>
+<p>Tap or click <strong>Add Your First Bill</strong>. Give it a name, an amount, how often
+it repeats and when it's first due. Kalends reminds you before it's due; when you've paid
+it, mark it paid and Kalends moves on to the next one.</p>
+<p><a href="{{ '/getting-started/' | relative_url }}">Read the full Getting started guide</a>.</p>
+
+<h2>Kalends doesn't pay your bills</h2>
+<p>Kalends keeps track of them. It never connects to your bank or moves money. Marking a
+bill paid records that <em>you</em> paid it, and <strong>Autopay</strong> is for bills your
+payee already collects automatically: Kalends records those as paid on their due day.</p>
+
+<h2>A reminder didn't arrive</h2>
+<ul>
+  <li>Open Kalends' <strong>Settings</strong> and look under <strong>Reminders</strong>. If
+      notifications are off, there's a button there to turn them on.</li>
+  <li>Check the bill's <strong>Remind me</strong> setting and the <strong>Time of day</strong>
+      in Settings.</li>
+  <li>If you added the bill after its reminder time had passed, the reminder comes on the due
+      day instead. A bill already overdue has no reminder; it's at the top of Upcoming.</li>
+</ul>
+<p>More in <a href="{{ '/features/reminders/' | relative_url }}">Reminders and Autopay</a>.</p>
+
+<h2>Syncing between iPhone and Mac</h2>
+<ul>
+  <li>Both devices must be signed in to the <strong>same</strong> iCloud account.</li>
+  <li>Check <strong>Settings → iCloud</strong> in Kalends. It should say <em>Syncing with
+      iCloud</em>, with when your data last synced underneath.</li>
+  <li>If it says <em>Offline</em>, your changes are kept on the device and sync when you're
+      back online.</li>
+  <li>The first sync on a new device can take a few minutes. Wait for your bills to appear
+      rather than adding them again.</li>
+</ul>
+<p>More in <a href="{{ '/features/sync/' | relative_url }}">iCloud sync</a>.</p>
+
+<h2>I marked the wrong bill paid</h2>
+<p>Tap or click <strong>Undo</strong> in the message that appears. If it's gone, open the
+bill and delete the payment from its <strong>History</strong>; the bill is due again for
+that date. See <a href="{{ '/features/bills/#correcting-a-payment' | relative_url }}">Correcting
+a payment</a>.</p>
+
+<h2>Kalends Pro</h2>
+<p>Bills, reminders, Autopay, monthly reports and sync are free, with no ads.
+<a href="{{ '/features/pro/' | relative_url }}">Kalends Pro</a> is a one-time purchase that
+adds the calendar, money flow, reports for a whole year, Paid on time, and CSV export and
+import. You can try it free for 14 days.</p>
+<p>Bought Pro but it isn't showing? In Kalends' Settings, tap or click
+<strong>Restore Purchases</strong>.</p>
+
+<h2>Privacy</h2>
+<p>Kalends collects no data about you. Read the
+<a href="{{ '/privacy/' | relative_url }}">privacy policy</a>.</p>
