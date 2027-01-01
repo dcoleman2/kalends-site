@@ -8,8 +8,8 @@ description: When Kalends reminds you about a bill, paying from a reminder, and 
 
 ## When reminders arrive
 
-Each bill has one reminder before each due date. By default it comes **3 days before**, at
-**9:00 AM**.
+Kalends reminds you before each bill's due date. By default that's **3 days before**, at
+**9:00 AM**. If the bill still isn't paid, you may get another reminder on the due day.
 
 - **For every bill:** change **Default reminder** and **Time of day** in
   [Settings]({{ '/features/settings/#reminders' | relative_url }}).
