@@ -42,7 +42,12 @@ first: the later ones are dimmed until you do.
 **Month** shows one month at a time: what's still due, and what's been paid or skipped. Use
 the arrows to change month.
 
-**Paid** lists every payment and skip, newest first.
+**Paid** lists every payment and skip, newest first. Dates from another year include the year.
+
+To see only some of them, use the **filter** button at the top of Paid and choose a **Tag**, a
+**Payee**, or both. A line above the list shows how many payments match and their total. Choose
+**No tag** or **No payee** for bills without one. **Clear** shows everything again, and so does
+leaving Paid.
 
 **On Mac** there are two more: **Overdue**, and **All bills**, which lists each bill once,
 however far off it's due.
